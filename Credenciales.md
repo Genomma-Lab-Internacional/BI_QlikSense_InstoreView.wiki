@@ -1,12 +1,12 @@
 
-rds: genommalab-businessintelligence
+**RDS** : `genommalab-businessintelligence`
 
-Database : "businessintelligence
+**Database** : `businessintelligence`
 
-host: `genommalab-businessintelligence.cgkb305m9bb6.us-east-1.rds.amazonaws.com`
+**Host** : `genommalab-businessintelligence.cgkb305m9bb6.us-east-1.rds.amazonaws.com`
 
-port: `3306`
+**Port** : `3306`
 
-password: `H8_G3n0mm4`
+**Password** : `H8_G3n0mm4`
 
 user: `admin`
